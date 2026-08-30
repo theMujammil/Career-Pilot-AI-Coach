@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 120" width="520" height="120">
+  <defs>
+    <linearGradient id="iconGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06b6d4" />
+      <stop offset="100%" stop-color="#3b82f6" />
+    </linearGradient>
+    <linearGradient id="aiGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0ea5e9" />
+      <stop offset="100%" stop-color="#06b6d4" />
+    </linearGradient>
+  </defs>
+
+  <!-- Wing / Tech Node Emblem -->
+  <g transform="translate(15, 20)">
+    <!-- Main ascending block -->
+    <path d="M 15 70 L 0 45 L 35 10 L 50 35 Z" fill="url(#iconGrad)"/>
+    <!-- Secondary ascending block -->
+    <path d="M 45 60 L 30 35 L 65 0 L 80 25 Z" fill="url(#aiGrad)" opacity="0.9"/>
+    <!-- Tech Dot -->
+    <circle cx="65" cy="65" r="8" fill="#8b5cf6" />
+    <!-- Connector line -->
+    <path d="M 40 50 L 60 60" stroke="#8b5cf6" stroke-width="4" stroke-linecap="round"/>
+  </g>
+
+  <!-- Branding Text -->
+  <text x="115" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-weight="800" font-size="58" fill="white" letter-spacing="-1.5">CareerPilot</text>
+  
+  <text x="430" y="78" font-family="-apple-system, BlinkMacSystemFont, 'Inter', 'Segoe UI', sans-serif" font-weight="900" font-size="58" fill="url(#aiGrad)" letter-spacing="-1">Ai</text>
+</svg>
